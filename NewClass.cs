@@ -8,5 +8,9 @@ namespace ConsoleApp1
 {
     internal class NewClass
     {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("Novooooo");
+        }
     }
 }
